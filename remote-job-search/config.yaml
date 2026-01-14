@@ -1,0 +1,23 @@
+# Remote Job Search Configuration
+
+search:
+  keywords:
+    - "data"
+    - "analytics"
+    - "python"
+    - "sql"
+  exclude_keywords:
+    - "senior staff"
+    - "director"
+    - "VP"
+  location: "worldwide"  # or specific regions
+  job_types:
+    - "full-time"
+    - "contract"
+
+scrapers:
+  enabled:
+    - "remoteok"
+    - "weworkremotely"
+    - "remotive"
+  rate_limit_seconds: 2
